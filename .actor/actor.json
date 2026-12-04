@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-filings-scraper",
+  "title": "SEC EDGAR 10-K/10-Q/8-K Filings Scraper",
+  "description": "Fetches recent SEC EDGAR 10-K, 10-Q, and 8-K filings for any US public company CIK via the official data.sec.gov JSON API.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "output": "./output_schema.json",
+  "environmentVariables": {}
+}

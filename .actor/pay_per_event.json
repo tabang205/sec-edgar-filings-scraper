@@ -1,0 +1,9 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": {
+    "filing-fetched": {
+      "eventTitle": "SEC filing fetched",
+      "eventPriceUsd": 0.003
+    }
+  }
+}
